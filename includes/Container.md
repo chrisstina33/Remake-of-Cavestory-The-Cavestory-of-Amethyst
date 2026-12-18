@@ -1,0 +1,5 @@
+#The "includes" folder
+##*What does it even have?*
+It will have all the libraries and frameworks which I downloaded as well as the graphics header file (graphics.h) so that it can be found by our source files. The path to our header file should be found here.
+
+##What needs to be added next: the frameworks, sprites, backgrounds and libs+path (learn how to figure it out on Windows x64 :) 
