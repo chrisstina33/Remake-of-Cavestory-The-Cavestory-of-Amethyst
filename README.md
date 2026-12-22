@@ -1,3 +1,5 @@
+.diff
+
 # @@THE CAVESTORY OF AMETHYST@@
 ## This repository contains 2 sections:
 1. +[The scripts written in Luau, for the game I have created in Roblox Studio in order for some features to work]+ (#section1)
