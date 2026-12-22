@@ -1,5 +1,4 @@
-.diff
-
+<script src="https://gist.github.com/pvrego/2e346674c3abbaa6366dfe86b8488dc9.js"></script>
 # @@THE CAVESTORY OF AMETHYST@@
 ## This repository contains 2 sections:
 1. +[The scripts written in Luau, for the game I have created in Roblox Studio in order for some features to work]+ (#section1)
