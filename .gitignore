@@ -1,0 +1,9 @@
+/build/
+/vcpkg_installed/
+/CMakeUserPresets.json
+
+# Local SDL runtime download; vcpkg supplies the development package.
+/SDL3-3.4.22-win32-x64.zip
+
+# Local Cave Story files are not included in the repository.
+/CaveStory/

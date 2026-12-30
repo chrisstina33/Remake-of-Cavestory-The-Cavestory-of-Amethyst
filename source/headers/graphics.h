@@ -1,8 +1,7 @@
 #ifndef GRAPHICS_H
 #define GRAPHICS_H
 
-struct SDL_WINDOW;
-struct SDL_RENDERER;
+#include <SDL3/SDL.h>
 
 class Graphics{
         public:
@@ -10,8 +9,8 @@ class Graphics{
             ~Graphics();
 
         private:
-            SDL_WINDOW* _window;
-            SDL_RENDERER* _renderer;
+            SDL_Window* _window;
+            SDL_Renderer* _renderer;
 };
 
 #endif
